@@ -1,0 +1,138 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    background-color: #f9f5ef;
+}
+
+/* Top Band */
+.top-band {
+    background: #7a1f1f;
+    color: white;
+    text-align: center;
+    padding: 8px;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    padding: 15px;
+    background: white;
+}
+
+.logo {
+    width: 220px;
+}
+
+/* Navbar */
+.navbar {
+    background: #b88a44;
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+.navbar ul li a {
+    color: white;
+    padding: 15px 20px;
+    display: block;
+    text-decoration: none;
+}
+
+.navbar ul li a:hover {
+    background: #7a1f1f;
+}
+
+/* Cover Section */
+.cover {
+    height: 400px;
+    background: url('cover.jpg') center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding-top: 120px;
+}
+
+.cover h1 {
+    font-size: 40px;
+}
+
+.cover button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #b88a44;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* About */
+.about {
+    padding: 40px;
+    text-align: center;
+}
+
+.about h2 {
+    color: #7a1f1f;
+    margin-bottom: 15px;
+}
+
+/* Why Choose Us */
+.why {
+    background: #fff;
+    padding: 40px;
+    text-align: center;
+}
+
+.why-box {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+/* Stories */
+.stories {
+    padding: 40px;
+    text-align: center;
+}
+
+.story-box {
+    background: #fff;
+    margin: 20px auto;
+    padding: 20px;
+    width: 60%;
+    border-radius: 8px;
+}
+
+/* CTA */
+.cta {
+    background: #7a1f1f;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+.cta button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #b88a44;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* Footer */
+.footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
